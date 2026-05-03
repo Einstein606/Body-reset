@@ -1,0 +1,24 @@
+{
+  "name": "1MONTH BODY RESET",
+  "short_name": "BODY RESET",
+  "description": "1ヶ月で腹筋・横腹を仕上げるフィットネスアプリ",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d0d1a",
+  "theme_color": "#0d0d1a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
